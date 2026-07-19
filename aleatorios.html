@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Números aleatorios</title>
+
+    <link rel="icon" href="data:,">
+
+    <script src="utilitarios.js"></script>
+    <script src="aleatorios.js"></script>
+</head>
+
+<body>
+
+    <h1>Generador de números aleatorios</h1>
+
+    <label for="txtCantidad">Ingrese una cantidad entre 5 y 20:</label>
+
+    <input type="text" id="txtCantidad">
+
+    <input
+        type="button"
+        value="GENERAR ALEATORIOS"
+        onclick="generarAleatorios()"
+    >
+
+    <br><br>
+
+    <div id="divResultados"></div>
+
+</body>
+
+</html>
